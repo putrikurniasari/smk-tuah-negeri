@@ -1,15 +1,15 @@
 /* style.css */
 :root {
-  --primary-color: #0b2f8a;
-  --secondary-color: #0a2463;
-  --accent-color: #fca311;
-  --bg-light: #f4f7fb;
-  --text-dark: #1e293b;
+  --primary-color: #0c1e3d;
+  --secondary-color: #0f172a;
+  --accent-color: #3b82f6;
+  --bg-light: #f8fafc;
+  --text-dark: #334155;
   --text-light: #ffffff;
 }
 
 body {
-  font-family: 'Poppins', sans-serif;
+  font-family: 'Plus Jakarta Sans', sans-serif;
   background-color: var(--bg-light);
   color: var(--text-dark);
   scroll-behavior: smooth;
@@ -24,8 +24,8 @@ body {
 }
 
 .navbar-scrolled {
-  background-color: #0b2f8a !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+  background-color: #0c1e3d !important;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
   padding: 10px 0;
 }
 
@@ -78,7 +78,7 @@ body {
   left: 0;
   width: 100%;
   height: 100%;
-  background: linear-gradient(135deg, rgba(11, 47, 138, 0.85), rgba(10, 36, 99, 0.7));
+  background: linear-gradient(135deg, rgba(12, 30, 61, 0.9), rgba(15, 23, 42, 0.8));
   z-index: 1;
 }
 
@@ -108,19 +108,19 @@ body {
   border-radius: 50px;
   transition: all 0.3s ease;
   border: none;
-  box-shadow: 0 5px 15px rgba(252, 163, 17, 0.4);
+  box-shadow: 0 4px 14px rgba(59, 130, 246, 0.3);
 }
 
 .btn-accent:hover {
-  background-color: #e5940e;
-  transform: translateY(-3px);
-  box-shadow: 0 8px 20px rgba(252, 163, 17, 0.6);
+  background-color: #2563eb;
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(59, 130, 246, 0.4);
   color: #fff;
 }
 
 /* Section General */
 section {
-  padding: 80px 0;
+  padding: 100px 0;
 }
 
 .section-title {
@@ -146,22 +146,22 @@ section {
 
 /* Profil Section */
 .profil-img {
-  border-radius: 20px;
-  box-shadow: 0 15px 35px rgba(11, 47, 138, 0.15);
-  transition: 0.3s;
+  border-radius: 16px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  transition: 0.4s ease;
 }
 
 .profil-img:hover {
-  transform: scale(1.02);
+  transform: scale(1.02) translateY(-4px);
 }
 
 /* Cards (Jurusan & Berita) */
 .premium-card {
   background: #ffffff;
-  border: none;
+  border: 1px solid rgba(0, 0, 0, 0.05);
   border-radius: 16px;
   padding: 30px 20px;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
   transition: all 0.4s ease;
   height: 100%;
   position: relative;
@@ -169,8 +169,8 @@ section {
 }
 
 .premium-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 15px 40px rgba(11, 47, 138, 0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.08);
 }
 
 .premium-card::before {
@@ -225,13 +225,14 @@ section {
   padding: 15px;
   background: #fff;
   border-radius: 12px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.03);
-  transition: 0.3s;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0, 0, 0, 0.03);
+  transition: 0.3s ease;
 }
 
 .contact-info-item:hover {
-  transform: translateX(5px);
-  box-shadow: 0 5px 20px rgba(0,0,0,0.06);
+  transform: translateX(4px);
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.05);
 }
 
 .contact-info-icon {
@@ -319,13 +320,13 @@ footer {
   border: none;
   padding: 12px 25px;
   border-radius: 8px;
-  transition: 0.3s;
+  transition: 0.3s ease;
 }
 
 .btn-primary:hover {
   background-color: var(--secondary-color);
   transform: translateY(-2px);
-  box-shadow: 0 8px 20px rgba(11, 47, 138, 0.3);
+  box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.15);
 }
 
 /* Responsiveness */
@@ -334,7 +335,7 @@ footer {
     font-size: 2.2rem;
   }
   .navbar-collapse {
-    background: #0b2f8a;
+    background: #0c1e3d;
     padding: 20px;
     border-radius: 10px;
     margin-top: 10px;
